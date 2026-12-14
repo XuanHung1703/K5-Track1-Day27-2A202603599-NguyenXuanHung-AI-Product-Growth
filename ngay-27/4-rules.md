@@ -1,49 +1,46 @@
 # Trạm 4 · Luật xử lý
 
-Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số vượt mức · **TRONG / TRÊN** bao lâu hoặc bao nhiêu khách · **VÀ** mẫu đủ lớn (khi số dễ nhiễu) · **THÌ** hành động bắt đầu bằng động từ · **KHÔNG THÌ** điều bị cấm.
+## Luật 1 · L1 ⏹
 
-- Chọn 5 chỉ số quan trọng nhất, ưu tiên chỉ số báo sớm; mỗi chỉ số một luật. Ghi `id` ở tiêu đề luật.
-- Ngưỡng trong NẾU lấy từ `3-thresholds.md`.
-- Luật ngừng (vế THÌ bảo bạn dừng một việc đang làm): thêm `⏹` cuối tiêu đề. **Ít nhất 2 luật ⏹.**
-- Vế THÌ không dùng: xem xét, cân nhắc, đánh giá lại, theo dõi thêm.
-- Vế KHÔNG THÌ: phản xạ đầu tiên của bạn khi đèn này đỏ, viết thành điều cấm.
-- Dòng `VÀ` tuỳ chọn: không cần thì xoá dòng đó.
+- NẾU: L1 <33,80% ở cohort đến từ một đợt tăng quảng cáo.
+- TRONG: Một cohort đã có đủ ba điểm W4, W5 và W6.
+- VÀ: W5 và W6 của chính cohort đó đều dưới 33,80%, xác nhận lần sụt sau W4 chưa hồi phục.
+- THÌ: Dừng tăng ngân sách và tắt nhóm quảng cáo mở rộng của cohort đó ở kỳ phân bổ tiếp theo. Giữ nguyên nhóm đối chứng, nhờ Growth đối chiếu kênh và bước tạo biên bản đầu tiên, giao PM phỏng vấn 5 tài khoản rời bỏ trong tuần.
+- KHÔNG THÌ: Không bù tỷ lệ giữ chân thấp bằng thêm ngân sách quảng cáo hoặc ưu đãi trả phí.
 
-## Luật 1 · <!-- TODO: id chỉ số, thêm ⏹ nếu là luật ngừng -->
-- NẾU: <!-- TODO: id, phép so sánh, ngưỡng bằng số -->
-- TRONG: <!-- TODO: bao lâu (2 tuần, 2 đợt liên tiếp …) hoặc trên bao nhiêu khách -->
-- VÀ: <!-- tuỳ chọn: mẫu đủ lớn, ví dụ "mỗi đợt ≥ … người" -->
-- THÌ: <!-- TODO: động từ + việc cụ thể làm được sáng thứ Hai tới -->
-- KHÔNG THÌ: <!-- TODO: điều bị cấm -->
+## Luật 2 · L2
 
-## Luật 2 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+- NẾU: L2 <52,36%.
+- TRONG: Hai cohort tuần đã đủ tuổi D7 liên tiếp.
+- VÀ: Mỗi cohort có ít nhất 100 tài khoản hợp lệ, có log cho bước ghi âm và tạo biên bản.
+- THÌ: Tách phễu theo thiết bị, sửa bước rơi nhiều nhất từ tạo tài khoản đến biên bản thật, và chạy thử bản sửa trên một nhóm ngẫu nhiên trong tuần sau.
+- KHÔNG THÌ: Không tính việc mở app, biên bản mẫu hoặc bản ghi lỗi vào lượt kích hoạt để làm đẹp KPI.
 
-## Luật 3 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 3 · O1 ⏹
 
-## Luật 4 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+- NẾU: Dự báo O1 >39.000đ/người/tháng.
+- TRONG: Hai lần chốt dự báo tuần liên tiếp thuộc cùng kỳ, sau khi đã có ít nhất 14 ngày log.
+- VÀ: FinOps đối soát đơn giá và loại bỏ dòng trùng theo mã lần gọi trước khi quyết.
+- THÌ: Đóng băng rollout tạo lại biên bản tự động nhiều lần. Ghi số tiền theo tính năng, sửa retry trùng, rồi thử trên một nhóm nhỏ dưới giới hạn chi phí.
+- KHÔNG THÌ: Không chuyển toàn bộ khách sang model rẻ hơn khi chưa chấm biên bản của nhóm thử bằng cùng tiêu chí chất lượng.
 
-## Luật 5 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 4 · O2 ⏹
+
+- NẾU: O2 >99.000đ/người/tháng.
+- TRONG: 1 tháng đã đóng chi phí.
+- VÀ: FinOps kiểm nhóm top 10% hợp lệ và truy được từng nhóm chi phí về nhật ký xử lý.
+- THÌ: Tạm dừng mở rộng quyền tạo lại không giới hạn cho nhóm dùng nặng. Giữ quyền đã mua, sửa tác vụ chạy lặp, và thử giới hạn lượt tạo lại trên nhóm thử đã đồng ý.
+- KHÔNG THÌ: Không tăng giá đồng loạt hoặc cắt chức năng đã cam kết để giải quyết chi phí của một nhóm nhỏ.
+
+## Luật 5 · G1 ⏹
+
+- NẾU: G1 >8,45%/tháng.
+- TRONG: 2 tháng đã đóng liên tiếp.
+- VÀ: Billing đã phân loại hết thuê bao mất quyền theo hủy chủ động và lỗi thu tiền.
+- THÌ: Dừng mở thêm chiến dịch trả phí. Sửa lỗi thu tiền nếu đó là nhánh chính, nếu không thì gọi năm khách đã hủy để chọn một vấn đề trải nghiệm cần sửa tuần tới.
+- KHÔNG THÌ: Không giảm giá cả tập khách để kéo lại chỉ số khi chưa xác định lý do churn.
 
 ## Guardrail
 
-- <!-- TODO: chỉ số nào không được xấu đi khi bạn đẩy chỉ số nào, ở mức nào. Ví dụ dạng: "Khi đẩy [chỉ số chính] lên, [chỉ số khác] không được vượt [mức]; vượt thì thay đổi đó không tính là thắng." -->
+- Khi tăng L1 bằng tính năng onboarding hoặc xử lý biên bản, O1 dự báo của nhóm thử phải ≤29.000đ/người/tháng và không cao hơn nhóm đối chứng cùng kỳ. Nếu vượt một trong hai điều kiện thì ngừng mở rộng thử nghiệm và kiểm chi phí theo tính năng. Vẫn giữ điều kiện O2 ≤99.000đ để mức bình quân không che lãi góp âm ở nhóm dùng nặng.
+- Nếu nhiều luật đủ điều kiện cùng lúc, ưu tiên O2 rồi O1 để chặn chi phí, sau đó G1, L1, L2. Màu đỏ khởi động kiểm tra điều kiện của luật; chỉ thi hành khi đủ cửa sổ và bằng chứng.

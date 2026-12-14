@@ -25,7 +25,7 @@ Mốc 2,10% ở O3 dùng nhóm app freemium của báo cáo và cùng định ng
 
 ### L2
 
-- Giả định chuyển tiếp đến W4 là 60% trong nhóm đã kích hoạt so với 5% trong nhóm chưa kích hoạt; W4 dự phóng = 5% + (60% − 5%) × tỷ lệ kích hoạt.
+- Giả định chuyển tiếp đến W4 là 60% trong nhóm đã kích hoạt so với 5% trong nhóm chưa kích hoạt; W4 dự phóng = 5% + (60% − 5%) × tỷ lệ kích hoạt. Viết dưới dạng tỷ lệ thập phân, 0,60 − 0,05 = 0,55.
 - Xanh kích hoạt = (39,44% − 5%) ÷ (60% − 5%) ≈ 62,62%.
 - Đỏ khi thấp hơn (33,80% − 5%) ÷ (60% − 5%) ≈ 52,36%. Sau hai cohort đủ W4, kiểm các xác suất chuyển tiếp này bằng bảng chéo kích hoạt × quay lại W4.
 
